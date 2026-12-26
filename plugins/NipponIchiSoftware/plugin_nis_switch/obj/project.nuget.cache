@@ -1,0 +1,53 @@
+{
+  "version": 2,
+  "dgSpecHash": "xOsAixYAQIk=",
+  "success": true,
+  "projectFilePath": "/Users/inochipm/Desktop/Kuriimu2-imgui/plugins/NipponIchiSoftware/plugin_nis_switch/plugin_nis_switch.csproj",
+  "expectedPackageFiles": [
+    "/Users/inochipm/.nuget/packages/bcnencoder.net/2.2.1/bcnencoder.net.2.2.1.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/communitytoolkit.highperformance/8.4.0/communitytoolkit.highperformance.8.4.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/easycompressor/2.1.0/easycompressor.2.1.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/easycompressor.lzma/2.1.0/easycompressor.lzma.2.1.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/k4os.compression.lz4/1.3.8/k4os.compression.lz4.1.3.8.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/k4os.compression.lz4.streams/1.3.8/k4os.compression.lz4.streams.1.3.8.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/k4os.hash.xxhash/1.0.8/k4os.hash.xxhash.1.0.8.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/lzma-sdk/22.1.1/lzma-sdk.22.1.1.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/9.0.4/microsoft.extensions.dependencyinjection.abstractions.9.0.4.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/microsoft.netcore.platforms/5.0.0/microsoft.netcore.platforms.5.0.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/microsoft.win32.systemevents/5.0.0/microsoft.win32.systemevents.5.0.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/pvrtexlib.net/1.0.3/pvrtexlib.net.1.0.3.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/rectanglebinpack.csharp/1.0.4/rectanglebinpack.csharp.1.0.4.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/serilog/4.2.0/serilog.4.2.0.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/sharpziplib/1.4.2/sharpziplib.1.4.2.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/sixlabors.fonts/2.1.3/sixlabors.fonts.2.1.3.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/sixlabors.imagesharp/3.1.12/sixlabors.imagesharp.3.1.12.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/sixlabors.imagesharp.drawing/2.1.7/sixlabors.imagesharp.drawing.2.1.7.nupkg.sha512",
+    "/Users/inochipm/.nuget/packages/system.drawing.common/5.0.3/system.drawing.common.5.0.3.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-gwg2-r3hj-4w44",
+      "projectPath": "/Users/inochipm/Desktop/Kuriimu2-imgui/plugins/NipponIchiSoftware/plugin_nis_switch/plugin_nis_switch.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/inochipm/Desktop/Kuriimu2-imgui/plugins/NipponIchiSoftware/plugin_nis_switch/plugin_nis_switch.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    },
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'SixLabors.ImageSharp' 3.1.12 has a known high severity vulnerability, https://github.com/advisories/GHSA-j3p4-wp97-rph4",
+      "projectPath": "/Users/inochipm/Desktop/Kuriimu2-imgui/plugins/NipponIchiSoftware/plugin_nis_switch/plugin_nis_switch.csproj",
+      "warningLevel": 1,
+      "filePath": "/Users/inochipm/Desktop/Kuriimu2-imgui/plugins/NipponIchiSoftware/plugin_nis_switch/plugin_nis_switch.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
